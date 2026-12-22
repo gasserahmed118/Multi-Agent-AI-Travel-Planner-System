@@ -158,4 +158,6 @@ User Preferences
 
 ## 👨‍💻 Author
 
+Gasser Ahmed Mohamed 
+
 Developed as an AI project demonstrating practical applications of **LLMs, multi-agent systems, LangGraph, API integration, and Generative AI**.
