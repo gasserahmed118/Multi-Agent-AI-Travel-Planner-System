@@ -7,7 +7,7 @@ The application integrates real-world APIs to retrieve travel information and ge
 ## 🚀 Features
 
 - **Multi-Agent Architecture:** Specialized agents collaborate through a LangGraph workflow to handle different travel-planning tasks.
-- **AI-Powered Planning:** Uses Qwen2.5-1.5B-Instruct to generate personalized recommendations, budgets, itineraries, and travel reports.
+- **AI-Powered Planning:** Uses Qwen2.5-7B-Instruct to generate personalized recommendations, budgets, itineraries, and travel reports.
 - **Location & Weather:** Retrieves destination coordinates and weather forecasts.
 - **Attractions & Recommendations:** Finds nearby attractions, restaurants, and hotels.
 - **Currency Conversion:** Retrieves exchange rates based on the destination country.
@@ -41,7 +41,7 @@ The system uses LangGraph to organize specialized agents into a sequential workf
 | Python | Core development |
 | LangGraph | Agent workflow orchestration |
 | Hugging Face Transformers | LLM integration |
-| Qwen2.5-1.5B-Instruct | Text generation |
+| Qwen2.5-7B-Instruct | Text generation |
 | Streamlit | Interactive web interface |
 | Geoapify API | Attractions, restaurants, and hotels |
 | Open-Meteo API | Weather and geocoding |
