@@ -63,7 +63,7 @@ def geoapify_places(
         response = requests.get(
             url,
             params=params,
-            timeout=20
+            timeout=30
         )
 
         response.raise_for_status()
