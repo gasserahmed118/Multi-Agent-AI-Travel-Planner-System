@@ -89,7 +89,7 @@ def geoapify_places(
 def load_model():
     return pipeline(
         "text-generation",
-        model="Qwen/Qwen2.5-1.5B-Instruct",
+        model="Qwen/Qwen2.5-7B-Instruct",
         max_new_tokens=700,
         temperature=0.7
     )
